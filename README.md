@@ -1,0 +1,7 @@
+
+<!DOCTYPE html>
+<html>
+<body style="margin:0;background:black">
+<img style="width:100%;height:100vh;object-fit:contain" src="data:image/webp;base64,UklGRsQBAABXRUJQVlA4ILgBAACwDACdASpQADUAPwFsr1ArJaQjKzbdiWAgCWUAyNRQh9iaOCKYtE8Z81zuhQEf9aXJuSerqFB5fEETNUpSn/xIansaS5qyYZZD8B2Ywzj1J/ihWtYuam/0T3VXFY1aPpE17+xxq8BLXzCCbjucIAD+t8FRJHsCqW8BJrPti/Kj+2Z2QRfOQeU5lPXTqhPXhzTqpy7uZlKqzykVrNJ9AzTvvQsv+od7LmYTqzZGQDbsY+7dLqvvOCHgeNRcJlu42hbMq0euMQ220XzzHPwXXZ7EMKbTzVaDeoxDDi3UjFJiqFvWInCvs88hLp3apRozLMlayF+dZBT9apckNystGIfevEKZh/FH9ikgrbo9+qaT7R5gDkm433TsFVdD+IdAsT+rGkx1UQFH6hRkyqkIQU3wgkfJ+HKUBTY4wW1NtpdQ9yiDHBmKDxWrekZp87nQHiDqw+KQkSDf9vg/VuGn+aph9R8cDelEempeRERiCEDsa228XA1zD833TP9YmC2ol7xvhfdNKyRfbtMh11DoZj22fNU1iZGt86M1T48hVQVfHIjb++5Rz2TPZUxTjXOh0yl4Omba6cAAAA==">
+</body>
+</html>
